@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<style>
+body {
+    margin: 0;
+    padding: 30px;
+    background: #09275c;
+    font-family: Arial, sans-serif;
+    height: 2000px;
+}
+ 
+.bubble {
+    background: #eee;
+    padding: 30px 20px;
+    width: 165px;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+ 
+/* Bubbel 1: scrollt mee */
+.scroll-page {
+    position: static;
+}
+ 
+/* Bubbel 2: counter rechtsboven */
+.counter {
+    position: relative; 
+    margin-left: 280px;
+}
+ 
+.counter span {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+}
+ 
+/* Bubbel 3: rechtsonder in container */
+.bubble-container {
+    position: relative;
+    height: 500px;
+}
+ 
+.bottom-right {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+ 
+/* Bubbel 4: blijft bovenaan plakken */
+.sticky-top {
+    position: sticky;
+    top: 0;
+    margin-left: 280px;
+}
+ 
+/* Bubbel 5: klein stukje naar rechts */
+.move-right {
+    position: relative;
+    left: 250px;
+}
+</style>
+</head>
+ 
+<body>
+ 
+<div class="bubble scroll-page">
+    I scroll with the page!
+</div>
+ 
+<div class="bubble counter">
+    I have a little counter
+    <span>5</span>
+</div>
+ 
+<div class="bubble-container">
+    <div class="bubble bottom-right">
+        I am at the bottom right!
+    </div>
+</div>
+ 
+<div class="bubble sticky-top">
+    I stick to the top!
+</div>
+ 
+<div class="bubble move-right">
+    I am a little to the right.
+</div>
+ 
+</body>
+</html>

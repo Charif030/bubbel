@@ -1,0 +1,99 @@
+
+/* Algemene instellingen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeF5;
+}
+
+/* Sections */
+section {
+    padding: 40px 0;
+}
+
+.section-light {
+    background-color: #eeeeF5;
+}
+
+.section-dark {
+    background-color: #d6d3e8;
+}
+
+/* Kopjes */
+h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #252044;
+}
+
+h3 {
+    font-size: 19px;
+    color: #51418c;
+}
+
+/* Witte blokken */
+.white-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Tabel */
+table {
+    margin-bottom: 0 !important;
+}
+
+th {
+    background-color: #51418c !important;
+    color: white !important;
+}
+
+td {
+    padding: 12px !important;
+}
+
+a {
+    color: #51418c;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #9b59b6;
+    text-decoration: underline;
+}
+
+/* Product afbeelding */
+.product-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Tekst */
+p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Lijst */
+ul {
+    margin-bottom: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #252044;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}

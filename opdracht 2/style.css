@@ -1,0 +1,90 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background-color: #202c40;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.banner {
+    grid-column: 1 / 4;
+    background: linear-gradient(120deg, #164e63, #1e3a8a);
+    padding: 60px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.nieuws,
+.games,
+.updates {
+    background-color: #202c40;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.nieuws p,
+.updates p {
+    margin-top: 20px;
+}
+
+.game {
+    margin-top: 20px;
+    background-color: #334155;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.game img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.game h3 {
+    margin-top: 10px;
+}
+
+.footer {
+    background-color: #202c40;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+}
